@@ -847,13 +847,13 @@ const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if(entry.isIntersecting){
       // YouTube
-      animateCount('yt-subs',    2900,  '', 1800);
+      animateCount('yt-subs',    3200,  '', 1800);
       animateCount('yt-views',   4400000, '', 2200);
       // TikTok
       animateCount('tt-followers', 1500, '', 1600);
       animateCount('tt-likes',     83000,'', 2000);
       // Instagram
-      animateCount('ig-followers', 1500, '', 1600);
+      animateCount('ig-followers', 2100, '', 1600);
       observer.disconnect();
     }
   });
